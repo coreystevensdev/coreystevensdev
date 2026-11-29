@@ -35,6 +35,8 @@ These are built with AI assistance, which is worth saying plainly because the in
 
 **[langchain4j #5708](https://github.com/langchain4j/langchain4j/pull/5708)**: RAG chunking overlaps on purpose, which makes adjacent retrieved segments repeat text, and the model pays for that repetition twice. `OverlapRemovingContentAggregator` trims the duplicated span where two adjacent segments of the same document meet, and reads the splitter's own index metadata to decide adjacency instead of guessing from content. A decorator over any `ContentAggregator`, so the stock retriever is untouched. 15 tests. Open, 8/8 checks green. A langchain4j maintainer reviewed it, called it the cleanest of four competing PRs for the issue, and asked for the logic to move; reworked as a decorator in two days. Not merged.
 
+**[ragas #3147](https://github.com/explodinggradients/ragas/pull/3147)**: `is_finished()` returned False for every Anthropic completion, because langchain-anthropic reports the stop reason under both `finish_reason` and `stop_reason` and Ragas only read one of them, so an evaluation run counted finished responses as truncated. Reads both keys. Filed as [#3146](https://github.com/explodinggradients/ragas/issues/3146) with a reproduction first, then the fix: +99/-8, 974 upstream tests green. Approved by another contributor who exported the branch and ran the suite himself. Open, not merged.
+
 ## Stack
 
 - **AI:** LangGraph, LangSmith, Anthropic SDK, pgvector, Voyage AI, Ragas, RAG, SSE streaming, eval harnesses
