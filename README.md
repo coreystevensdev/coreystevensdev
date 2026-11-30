@@ -31,6 +31,14 @@ Nothing is stored. No database, no file persistence, no log line containing invo
 
 These are built with AI assistance, which is worth saying plainly because the interesting work is what has to exist around a model to make its output safe to ship. Tellsight, TaxCite and InvoiceFlow each carry a "How this was built" section naming what the model got wrong and what caught it. The short version: AI output is validated against a known-good set before it is stored, prompts are graded by a judge model that is deliberately not the model being graded, and published numbers get revised in public when a larger sample disagrees with them.
 
+## Open source
+
+Two pull requests open against projects I do not own. Neither is merged.
+
+**[langchain4j #5708](https://github.com/langchain4j/langchain4j/pull/5708)**: RAG chunking overlaps on purpose, so adjacent retrieved segments repeat text and the model pays for that twice. `OverlapRemovingContentAggregator` trims the duplicated span where two adjacent segments of the same document meet, reading the splitter's own index metadata rather than guessing from content. A decorator over any `ContentAggregator`, so the stock retriever is untouched. 15 tests, 8/8 checks green. A maintainer called it the cleanest of four competing PRs for the issue and asked for the logic to move; reworked in two days. Silent since September.
+
+**[ragas #3147](https://github.com/vibrantlabsai/ragas/pull/3147)**: `is_finished()` returned False for every Anthropic completion, so an evaluation run counted finished responses as truncated. langchain-anthropic reports the stop reason under both `finish_reason` and `stop_reason`, and Ragas read one of them. Filed [#3146](https://github.com/vibrantlabsai/ragas/issues/3146) with a reproduction first, then the fix. +131/-9, 978 upstream tests green, approved by another contributor who exported the branch and ran the suite himself. The second commit fixes four regressions my first version introduced, which the eleven tests already in that file could not see.
+
 ## Stack
 
 - **AI:** LangGraph, LangSmith, Anthropic SDK, pgvector, Voyage AI, Ragas, RAG, SSE streaming, eval harnesses
