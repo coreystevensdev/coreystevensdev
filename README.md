@@ -12,7 +12,7 @@ The hard part is not producing an answer, it is making sure the answer came from
 
 **[Tellsight](https://tellsight.coreystevens.dev)** reads a small business's numbers and says what changed and what it means, then emails that explanation weekly. Upload a CSV or connect QuickBooks; the dashboard loads with sample data so you can see it work first. [Source](https://github.com/coreystevensdev/tellsight)
 
-The model never sees a customer's transactions. The function that builds the prompt accepts computed statistics and will not accept data rows, so the privacy boundary is a type signature rather than a code-review habit. Tenant isolation lives in PostgreSQL itself rather than in application code, which means a missing `WHERE` clause in a query cannot leak another business's data. Three-stage pipeline: compute the statistics, score them for what an owner would actually care about, then assemble the prompt. Streaming summaries, a four-queue background pipeline for the weekly digest, an offline eval harness with a judge model deliberately different from the one being graded, Stripe billing. Running on EC2 and RDS. 6,082 tests.
+The model never sees a customer's transactions. The function that builds the prompt accepts computed statistics and will not accept data rows, so the privacy boundary is a type signature rather than a code-review habit. Tenant isolation lives in PostgreSQL itself rather than in application code, which means a missing `WHERE` clause in a query cannot leak another business's data. Three-stage pipeline: compute the statistics, score them for what an owner would actually care about, then assemble the prompt. Streaming summaries, a four-queue background pipeline for the weekly digest, an offline eval harness with a judge model deliberately different from the one being graded, Stripe billing. Running on EC2 and RDS. 6,104 tests.
 
 **[InvoiceFlow](https://invoiceflow-cs.vercel.app)** turns a PDF invoice into structured JSON in about five seconds. Drop a file or hit "Use sample", and every extracted field shows the source text it was read from. [Source](https://github.com/coreystevensdev/invoiceflow)
 
@@ -43,7 +43,7 @@ Two pull requests open against projects I do not own. Neither is merged.
 
 - **AI:** LangGraph, LangSmith, Anthropic SDK, pgvector, Voyage AI, Ragas, RAG, SSE streaming, eval harnesses
 - **Languages:** Python, TypeScript, Go, Java, C#
-- **Backend:** FastAPI, Express 5, Spring Boot 3, ASP.NET Core, Node.js
+- **Backend:** FastAPI, Express 5, Spring Boot 4, ASP.NET Core, Node.js
 - **Data:** PostgreSQL, Redis, BullMQ, SQLAlchemy, EF Core, Drizzle ORM
 - **Infra:** AWS EC2, RDS, ECR, Terraform, Docker, Helm, GitHub Actions OIDC, CloudWatch
 - **Testing:** pytest + respx, Vitest + Playwright, Testcontainers, xUnit, Ragas
