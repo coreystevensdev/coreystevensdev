@@ -1,31 +1,29 @@
-I build AI systems and backend APIs in Python, TypeScript, Go, Java, and C#.
+# Corey Stevens
 
-Based in Philadelphia, open to Software Engineer and AI Engineer roles, remote or around PA, DE, NJ and DC. Everything linked below is live, and the demos run in a browser with no signup. [Get in touch](#contact).
+Software engineering graduate (B.S. Computer Science, 2025) building full-stack applications, backend APIs and evaluated AI systems in Python, TypeScript, Java, C# and Go.
 
-## Start here
+Based in Philadelphia. Open to software engineering and AI application engineering roles, remote or around PA, DE, NJ and DC.
 
-Three that show the most. All nine are listed further down.
+[LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Contact](#contact)
 
-**[TaxCite](https://taxcite.coreystevens.dev/)** answers a tax question from the IRS publications and names the page it used, so you can go read the source instead of trusting the model. [Source](https://github.com/coreystevensdev/taxcite)
+## Featured projects
 
-The hard part is not producing an answer, it is making sure the answer came from the right passage. Searching by meaning alone scores a question and a passage separately, which measures what a passage is *about* rather than whether it answers *this* question, so retrieval pulls 24 candidates and a second model reads each question-passage pair together to pick the 8 worth sending. Quality is measured rather than asserted: 50 questions scored for faithfulness (0.959), context precision (0.865) and answer relevancy (0.646), with every question's individual score committed beside the aggregate so a change to retrieval is a paired comparison rather than two averages that might differ by luck. The page opens on that eval, worst question first. LangGraph, pgvector, Voyage embeddings, Ragas, and a human approval step before anything is generated. 223 tests.
+| Project | Engineering highlights | Demo |
+| --- | --- | --- |
+| [Tellsight](https://github.com/coreystevensdev/tellsight) | Multi-tenant analytics, PostgreSQL RLS, background jobs, AI evaluation and CI security checks | [Demo](https://tellsight.coreystevens.dev/) |
+| [TaxCite](https://github.com/coreystevensdev/taxcite) | RAG over 14 IRS publications, human approval, 50-question evaluation with 0.959 faithfulness | [Demo](https://taxcite.coreystevens.dev/) |
+| [TitleRate](https://github.com/coreystevensdev/titlerate-java) | Java/Spring Boot, tiered financial calculations, Flyway and Testcontainers | [Demo](https://titlerate.coreystevens.dev/) |
+| [Portfolio Rebalancer](https://github.com/coreystevensdev/portfolio-rebalancer) | ASP.NET Core, MediatR CQRS, user isolation and tolerance-based order planning | [Demo](https://rebalancer.coreystevens.dev/) |
+| [InvoiceFlow](https://github.com/coreystevensdev/invoiceflow) | Schema-validated invoice extraction, source evidence and evaluation on 150 invoices | [Demo](https://invoiceflow-cs.vercel.app/) |
+| [rolling-cost-cap](https://github.com/coreystevensdev/rolling-cost-cap) | Thread-safe, dependency-free Python cost circuit breaker; reported 100% branch coverage | [PyPI](https://pypi.org/project/rolling-cost-cap/) |
 
-**[Tellsight](https://tellsight.coreystevens.dev)** reads a small business's numbers and says what changed and what it means, then emails that explanation weekly. Upload a CSV or connect QuickBooks; the dashboard loads with sample data so you can see it work first. [Source](https://github.com/coreystevensdev/tellsight)
+## Additional projects
 
-The model never sees a customer's transactions. The function that builds the prompt accepts computed statistics and will not accept data rows, so the privacy boundary is a type signature rather than a code-review habit. Tenant isolation lives in PostgreSQL itself rather than in application code, which means a missing `WHERE` clause in a query cannot leak another business's data. Three-stage pipeline: compute the statistics, score them for what an owner would actually care about, then assemble the prompt. Streaming summaries, a four-queue background pipeline for the weekly digest, an offline eval harness with a judge model deliberately different from the one being graded, Stripe billing. Running on EC2 and RDS. 6,104 tests.
+- **[bondcalc](https://github.com/coreystevensdev/bondcalc)** — Go API for bond yield and duration using numerical methods. [Demo](https://bondcalc.coreystevens.dev/)
+- **[TitleTrace](https://github.com/coreystevensdev/titletrace)** — LangGraph agent with concurrent public-record lookups and conditional follow-up. [Demo](https://titletrace.coreystevens.dev/)
+- **[Fairline](https://github.com/coreystevensdev/fairline)** — Human approval and deterministic validation of agent outputs; public demo uses labeled sample data and does not execute wagers. [Demo](https://fairline.coreystevens.dev/)
 
-**[InvoiceFlow](https://invoiceflow-cs.vercel.app)** turns a PDF invoice into structured JSON in about five seconds. Drop a file or hit "Use sample", and every extracted field shows the source text it was read from. [Source](https://github.com/coreystevensdev/invoiceflow)
-
-Nothing is stored. No database, no file persistence, no log line containing invoice content, and that is a property of the codebase rather than a policy: no database dependency exists in it at all. The schema is enforced where the model's response arrives, so a malformed reply never reaches application code, and ten typed error codes each map to a title and a next step so a failure explains itself. Measured against 150 ground-truth invoices across nine fields each. 179 tests.
-
-## Six more, all live
-
-- **[Fairline](https://fairline.coreystevens.dev/)** grades sports bets on whether the price beat where the market closed, not on whether the bet won, which is the harder standard. A human approves every pick before it goes anywhere. [Source](https://github.com/coreystevensdev/fairline)
-- **[TitleTrace](https://titletrace.coreystevens.dev/)** takes a PA or NJ address and assembles what the public record says: owner, deeds, liens, zoning, flood zone. An agent fires five record lookups at once rather than in sequence, then chases detail only where there is something to chase. [Source](https://github.com/coreystevensdev/titletrace)
-- **[Portfolio Rebalancer](https://rebalancer.coreystevens.dev/)** shows which holdings have drifted from your target allocation and what to trade to fix it, sells sequenced first so their proceeds fund the buys. Open a second tab and you get a different user who cannot see the first one's holdings. [Source](https://github.com/coreystevensdev/portfolio-rebalancer)
-- **[TitleRate](https://titlerate.coreystevens.dev/)** quotes a title insurance premium for PA or NJ. Rates are tiered, so the premium accumulates across brackets the way income tax does, and the page shows which bracket each part of the price landed in. [Source](https://github.com/coreystevensdev/titlerate-java)
-- **[bondcalc](https://bondcalc.coreystevens.dev/)** prices a bond: what it yields if held to maturity, and how much its price moves when rates move. Yield to maturity has no closed-form solution for most payment schedules, so it is solved by iteration. [Source](https://github.com/coreystevensdev/bondcalc)
-- **[rolling-cost-cap](https://github.com/coreystevensdev/rolling-cost-cap)** is a published Python library that stops a runaway API bill. "Expensive" is relative: ten cents is an anomaly when your median call costs two, and normal when it costs eight. So it tracks a rolling median and trips on a multiple of it, behind an absolute per-call ceiling and a monthly budget. `pip install rolling-cost-cap`
+Project READMEs contain architecture, setup, test methodology, evaluation trade-offs and known limitations. Metrics are repository-reported and demo links are provided for exploration.
 
 ## How I work with AI assistants
 
