@@ -4,7 +4,7 @@ Software engineering graduate (B.S. Computer Science, 2025) building full-stack 
 
 Based in Philadelphia. Open to software engineering and AI application engineering roles, remote or around PA, DE, NJ, NY and DC area.
 
-[LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Contact](#contact)
+[Portfolio](https://coreystevens.dev/) · [Resume (PDF)](https://coreystevens.dev/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Contact](#contact)
 
 ## Featured projects
 
