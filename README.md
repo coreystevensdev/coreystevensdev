@@ -1,8 +1,6 @@
 # Corey Stevens
 
-Software engineering graduate (B.S. Computer Science, 2025) building full-stack applications, backend APIs and evaluated AI systems in Python, TypeScript, Java, C# and Go.
-
-Based in Philadelphia. Open to software engineering and AI application engineering roles, remote or around PA, DE, NJ, NY and DC area.
+I'm a software engineer in the Philadelphia area. I graduated from Wilmington University in 2025 with a B.S. in Computer Science. I build full-stack applications, backend APIs and AI applications, and I'm looking for my first professional software engineering role.
 
 [Portfolio](https://coreystevens.dev/) · [Resume (PDF)](https://coreystevens.dev/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Contact](#contact)
 
@@ -19,23 +17,16 @@ Based in Philadelphia. Open to software engineering and AI application engineeri
 
 ## Additional projects
 
-- **[bondcalc](https://github.com/coreystevensdev/bondcalc)** — Go API for bond yield and duration using numerical methods. [Demo](https://bondcalc.coreystevens.dev/)
-- **[TitleTrace](https://github.com/coreystevensdev/titletrace)** — LangGraph agent with concurrent public-record lookups and conditional follow-up. [Demo](https://titletrace.coreystevens.dev/)
-- **[Fairline](https://github.com/coreystevensdev/fairline)** — Human approval and deterministic validation of agent outputs; public demo uses labeled sample data and does not execute wagers. [Demo](https://fairline.coreystevens.dev/)
-
-Project READMEs contain architecture, setup, test methodology, evaluation trade-offs and known limitations. Metrics are repository-reported and demo links are provided for exploration.
-
-## How I work with AI assistants
-
-These are built with AI assistance, which is worth saying plainly because the interesting work is what has to exist around a model to make its output safe to ship. Tellsight, TaxCite and InvoiceFlow each carry a "How this was built" section naming what the model got wrong and what caught it. The short version: AI output is validated against a known-good set before it is stored, prompts are graded by a judge model that is deliberately not the model being graded, and published numbers get revised in public when a larger sample disagrees with them.
+- **[bondcalc](https://github.com/coreystevensdev/bondcalc)**: Go API for bond yield and duration using numerical methods. [Demo](https://bondcalc.coreystevens.dev/)
+- **[TitleTrace](https://github.com/coreystevensdev/titletrace)**: LangGraph agent with concurrent public-record lookups and conditional follow-up. [Demo](https://titletrace.coreystevens.dev/)
+- **[Fairline](https://github.com/coreystevensdev/fairline)**: Human approval and deterministic validation of agent outputs; public demo uses labeled sample data and does not execute wagers. [Demo](https://fairline.coreystevens.dev/)
 
 ## Open source
 
-Two pull requests open against projects I do not own. Neither is merged.
+- [langchain4j #5708](https://github.com/langchain4j/langchain4j/pull/5708): Removes duplicate text from overlapping retrieved document segments.
+- [ragas #3147](https://github.com/vibrantlabsai/ragas/pull/3147): Fixes Anthropic completion-status handling. See [issue #3146](https://github.com/vibrantlabsai/ragas/issues/3146) for the reproduction.
 
-**[langchain4j #5708](https://github.com/langchain4j/langchain4j/pull/5708)**: RAG chunking overlaps on purpose, so adjacent retrieved segments repeat text and the model pays for that twice. `OverlapRemovingContentAggregator` trims the duplicated span where two adjacent segments of the same document meet, reading the splitter's own index metadata rather than guessing from content. A decorator over any `ContentAggregator`, so the stock retriever is untouched. 15 tests, 8/8 checks green. A maintainer called it the cleanest of four competing PRs for the issue and asked for the logic to move; reworked in two days. Silent since September.
-
-**[ragas #3147](https://github.com/vibrantlabsai/ragas/pull/3147)**: `is_finished()` returned False for every Anthropic completion, so an evaluation run counted finished responses as truncated. langchain-anthropic reports the stop reason under both `finish_reason` and `stop_reason`, and Ragas read one of them. Filed [#3146](https://github.com/vibrantlabsai/ragas/issues/3146) with a reproduction first, then the fix. +131/-9. A reviewer outside the project exported the branch, ran the unit suite (978 passed) and approved it. That reviewer also found four regressions my first version introduced, which the eleven tests I had added could not see, and the second commit fixes them.
+These are submitted pull requests, not merged contributions.
 
 ## Stack
 
@@ -45,6 +36,10 @@ Two pull requests open against projects I do not own. Neither is merged.
 - **Data:** PostgreSQL, Redis, BullMQ, SQLAlchemy, EF Core, Drizzle ORM
 - **Infra:** AWS EC2, RDS, ECR, Terraform, Docker, Helm, GitHub Actions OIDC, CloudWatch
 - **Testing:** pytest + respx, Vitest + Playwright, Testcontainers, xUnit, Ragas
+
+## Development approach
+
+I use AI-assisted development tools and verify implementations with automated tests and code review. My AI projects also include evaluation datasets and documented limitations. Project READMEs contain the reported metrics, architecture and setup instructions.
 
 ## Contact
 
