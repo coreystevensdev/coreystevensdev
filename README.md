@@ -1,6 +1,6 @@
 # Corey Stevens
 
-Software engineering graduate (B.S. Computer Science, 2025) building full-stack applications, backend APIs and evaluated AI systems in Python, TypeScript, Java, C# and Go.
+Software engineering graduate (B.S. Computer Science, Dec 2024) building full-stack applications, backend APIs and evaluated AI systems in Python, TypeScript, Java, C# and Go.
 
 Based in Philadelphia. Open to software engineering and AI application engineering roles, remote or around PA, DE, NJ, NY and DC area.
 
