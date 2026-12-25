@@ -10,8 +10,8 @@ Open to entry-level software engineering opportunities, remote or in the Philade
 
 | Project | Engineering highlights | Explore |
 | --- | --- | --- |
-| [Tellsight](https://github.com/coreystevensdev/tellsight) | Multi-tenant analytics with PostgreSQL row-level security, background jobs and AI summaries evaluated at 0.943 faithfulness across 87 samples | [Demo](https://tellsight.coreystevens.dev/) |
-| [TaxCite](https://github.com/coreystevensdev/taxcite) | RAG over 14 IRS publications, human approval and 0.959 faithfulness across 50 evaluation questions | [Demo](https://taxcite.coreystevens.dev/) |
+| [Tellsight](https://github.com/coreystevensdev/tellsight) | Multi-tenant analytics with PostgreSQL row-level security, background jobs and AI summaries scored 0.943 faithfulness across 87 samples (3 test datasets, earlier prompt version) | [Demo](https://tellsight.coreystevens.dev/) |
+| [TaxCite](https://github.com/coreystevensdev/taxcite) | RAG over 14 IRS publications, human approval and 0.959 self-graded faithfulness across 50 evaluation questions | [Demo](https://taxcite.coreystevens.dev/) |
 | [TitleRate](https://github.com/coreystevensdev/titlerate-java) | Java/Spring Boot API with illustrative tiered premium calculations, Flyway and Testcontainers | [Demo](https://titlerate.coreystevens.dev/) |
 | [Portfolio Rebalancer](https://github.com/coreystevensdev/portfolio-rebalancer) | ASP.NET Core, MediatR CQRS, user-scoped holdings and proposed rebalancing orders | [Demo](https://rebalancer.coreystevens.dev/) |
 | [InvoiceFlow](https://github.com/coreystevensdev/invoiceflow) | Schema-validated invoice extraction, model-generated source evidence and evaluation on 150 invoices | [Demo](https://invoiceflow-cs.vercel.app/) |
