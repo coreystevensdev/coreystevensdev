@@ -19,9 +19,9 @@ Open to entry-level software engineering opportunities, remote or in the Philade
 
 ## Other projects
 
-- **[BondCalc](https://github.com/coreystevensdev/bondcalc)** — Go API for bond yield and duration with Newton-Raphson solving. [Demo](https://bondcalc.coreystevens.dev/)
-- **[TitleTrace](https://github.com/coreystevensdev/titletrace)** — LangGraph property-record research agent with concurrent lookups and conditional follow-up. [Demo](https://titletrace.coreystevens.dev/)
-- **[Fairline](https://github.com/coreystevensdev/fairline)** — Agent output validation and human approval; the public demo uses labeled sample data and does not place wagers. [Demo](https://fairline.coreystevens.dev/)
+- **[BondCalc](https://github.com/coreystevensdev/bondcalc)**: Go API for bond yield and duration with Newton-Raphson solving. [Demo](https://bondcalc.coreystevens.dev/)
+- **[TitleTrace](https://github.com/coreystevensdev/titletrace)**: LangGraph property-record research agent with concurrent lookups and conditional follow-up. [Demo](https://titletrace.coreystevens.dev/)
+- **[Fairline](https://github.com/coreystevensdev/fairline)**: Agent output validation and human approval; the public demo uses labeled sample data and does not place wagers. [Demo](https://fairline.coreystevens.dev/)
 
 Metrics are repository-reported. Project READMEs explain evaluation scope, architecture, testing and limitations.
 
