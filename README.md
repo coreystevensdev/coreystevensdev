@@ -25,13 +25,6 @@ Open to entry-level software engineering opportunities, remote or in the Philade
 
 Metrics are repository-reported. Project READMEs explain evaluation scope, architecture, testing and limitations.
 
-## Open source
-
-- [LangChain4j #5708](https://github.com/langchain4j/langchain4j/pull/5708): Opt-in removal of duplicated overlap between retrieved document segments, with 15 regression tests.
-- [Ragas #3147](https://github.com/vibrantlabsai/ragas/pull/3147): Fixes Anthropic completion-status handling; includes regression tests and a reproduction in [issue #3146](https://github.com/vibrantlabsai/ragas/issues/3146).
-
-Both are submitted, open pull requests, not merged contributions.
-
 ## Technical skills
 
 - **Languages:** Python, TypeScript/JavaScript, Java, C#, Go, SQL
