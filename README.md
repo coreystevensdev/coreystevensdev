@@ -11,10 +11,10 @@ Open to entry-level software engineering opportunities, remote or in the Philade
 | Project | Engineering highlights | Explore |
 | --- | --- | --- |
 | [Tellsight](https://github.com/coreystevensdev/tellsight) | Multi-tenant analytics with PostgreSQL row-level security, background jobs and AI summaries scored 0.943 faithfulness across 87 samples (3 test datasets, earlier prompt version) | [Demo](https://tellsight.coreystevens.dev/) |
-| [TaxCite](https://github.com/coreystevensdev/taxcite) | RAG over 14 IRS publications, human approval and 0.959 self-graded faithfulness across 50 evaluation questions | [Demo](https://taxcite.coreystevens.dev/) |
+| [TaxCite](https://github.com/coreystevensdev/taxcite) | RAG over 14 IRS publications, human approval and self-graded faithfulness of 0.925 to 0.959 over six runs of 50 questions | [Demo](https://taxcite.coreystevens.dev/) |
 | [TitleRate](https://github.com/coreystevensdev/titlerate-java) | Java/Spring Boot API with illustrative tiered premium calculations, Flyway and Testcontainers | [Demo](https://titlerate.coreystevens.dev/) |
 | [Portfolio Rebalancer](https://github.com/coreystevensdev/portfolio-rebalancer) | ASP.NET Core, MediatR CQRS, user-scoped holdings and proposed rebalancing orders | [Demo](https://rebalancer.coreystevens.dev/) |
-| [InvoiceFlow](https://github.com/coreystevensdev/invoiceflow) | Schema-validated invoice extraction, model-generated source evidence and evaluation on 150 invoices | [Demo](https://invoiceflow-cs.vercel.app/) |
+| [InvoiceFlow](https://github.com/coreystevensdev/invoiceflow) | Schema-validated invoice extraction, model-generated source evidence and evaluation on 150 made-up invoices | [Demo](https://invoiceflow-cs.vercel.app/) |
 | [rolling-cost-cap](https://github.com/coreystevensdev/rolling-cost-cap) | Published, thread-safe Python cost monitoring library; 100% measured branch coverage and 170/173 mutants killed | [PyPI](https://pypi.org/project/rolling-cost-cap/) |
 
 ## Other projects
