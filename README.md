@@ -38,4 +38,4 @@ I use AI-assisted development tools, review code, test behavior and document tra
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Email](mailto:cstevens3446@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/coreystevensdev/) · [Email](mailto:coreystevensdev@gmail.com)
